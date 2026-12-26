@@ -1,0 +1,4 @@
+# Where every model in Content/Models comes from; a check reads this on each pull request.
+# Format: https://github.com/GV-Server-Mods/.github/tree/main/model-sources
+
+* = other mod: Resource Nodes by Math
